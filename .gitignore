@@ -23,6 +23,8 @@ override.tf.json
 *_override.tf
 *_override.tf.json
 
+.terraform/providers/registry.terraform.*
+
 # Ignore transient lock info files created by terraform apply
 .terraform.tfstate.lock.info
 
